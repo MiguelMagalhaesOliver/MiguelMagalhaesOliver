@@ -1,5 +1,5 @@
 # 🧑🏻‍💻 Miguel Magalhães
-**`Progamador Web Designer`**
+**`Progamador & Web Designer`**
 
 - 👋 Oi, eu sou a Miguel
 - 👀 Eu me interesso por Design
